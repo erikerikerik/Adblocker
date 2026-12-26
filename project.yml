@@ -1,0 +1,36 @@
+name: StreamGuard
+options:
+  bundleIdPrefix: com.streamguard
+  deploymentTarget:
+    macOS: "13.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_STYLE: Automatic
+packages: {}
+targets:
+  StreamGuard:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/StreamGuardApp
+      - Sources/StreamGuardShared
+    dependencies:
+      - target: StreamGuardFilter
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.streamguard.app
+        INFOPLIST_FILE: SystemExtension/StreamGuardApp-Info.plist
+        CODE_SIGN_ENTITLEMENTS: SystemExtension/StreamGuardApp.entitlements
+  StreamGuardFilter:
+    type: system-extension
+    platform: macOS
+    sources:
+      - SystemExtension/StreamGuardFilter/FilterDataProvider.swift
+      - Sources/StreamGuardShared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.streamguard.app.FilterExtension
+        INFOPLIST_FILE: SystemExtension/StreamGuardFilter/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SystemExtension/StreamGuardFilter/StreamGuardFilter.entitlements

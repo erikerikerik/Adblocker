@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- User LaunchAgent — runs as the logged-in user, no root required.
+         Port 5300 needs no elevated privileges. macOS only enforces
+         code-signing for system LaunchDaemons, not user LaunchAgents. -->
+    <key>Label</key>
+    <string>com.streamguard.daemon</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/streamguard-daemon</string>
+    </array>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>STREAMGUARD_BOOTSTRAP_UPSTREAM</key>
+        <string>__UPSTREAM_DNS__</string>
+    </dict>
+
+    <!-- Restart automatically if it crashes -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Start when the user logs in -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Logs go to the user's log directory.
+         install.sh replaces __HOME__ with the real home path. -->
+    <key>StandardOutPath</key>
+    <string>__HOME__/Library/Logs/StreamGuard/daemon.log</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/Library/Logs/StreamGuard/daemon-error.log</string>
+
+    <!-- Throttle restart on crash (10 s) -->
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+</dict>
+</plist>

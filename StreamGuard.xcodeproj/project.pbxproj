@@ -1,0 +1,470 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02DAFB076F170423AC8B3C9B /* FilterController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D2B2B2BC29165A141AF9B1 /* FilterController.swift */; };
+		1FDC2980170C03367EB0D76F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83904F914739C7EA75A3B7F2 /* SettingsView.swift */; };
+		22C0C6B17DC8881CB180A3C7 /* SharedRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDE1616EA6C9CDC46CF58DBE /* SharedRuleStore.swift */; };
+		27C788DFCE0CBAA3A5142C37 /* LiveFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197077D4B76F872F941AB047 /* LiveFeedView.swift */; };
+		8B6798D2D511B26C18D176BC /* FilterDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02273B828A47388AEC52962E /* FilterDataProvider.swift */; };
+		A8AE53B72E26AC1011B1F596 /* StreamGuardFilter.systemextension in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = 67D4108A9C6DC5A128F17215 /* StreamGuardFilter.systemextension */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B6824A3F2D8A089CB1A51741 /* StreamGuardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE696FD3A7C1B0E3B94BACC /* StreamGuardApp.swift */; };
+		BE3B9415EA3C40A7173DB0DC /* ListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4069CAAA430B8397FD188D9 /* ListsView.swift */; };
+		C5B4B767F2A080FDA6415F99 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DF47A2914F8164E7D090597 /* Models.swift */; };
+		CB1FED277EC6D4070E874C53 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A935EC5C2FB61BE33CD941E7 /* DashboardView.swift */; };
+		DFEC30EC8EDF562D7BA43164 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E0875CEAC23772598B21B2 /* AppState.swift */; };
+		EB601096BBF8874057E096B9 /* SharedRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDE1616EA6C9CDC46CF58DBE /* SharedRuleStore.swift */; };
+		EE7E487A73E4E9863117A3F4 /* IPCClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ADDAA9FA862DA7286744893 /* IPCClient.swift */; };
+		F335BCA0827B6AE750538892 /* CustomRulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F4908E8A8893BD99195E00 /* CustomRulesView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF6AB5AA1A8F551F1A4DC7D6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 75BD10C94690D3C5BED4FA29 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B6E71A4E33B677009DD95ECF;
+			remoteInfo = StreamGuardFilter;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D757DE1E01542A5725641D80 /* Embed System Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(SYSTEM_EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				A8AE53B72E26AC1011B1F596 /* StreamGuardFilter.systemextension in Embed System Extensions */,
+			);
+			name = "Embed System Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02273B828A47388AEC52962E /* FilterDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterDataProvider.swift; sourceTree = "<group>"; };
+		07E0875CEAC23772598B21B2 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		197077D4B76F872F941AB047 /* LiveFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveFeedView.swift; sourceTree = "<group>"; };
+		37F4908E8A8893BD99195E00 /* CustomRulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomRulesView.swift; sourceTree = "<group>"; };
+		67D4108A9C6DC5A128F17215 /* StreamGuardFilter.systemextension */ = {isa = PBXFileReference; explicitFileType = "wrapper.system-extension"; includeInIndex = 0; path = StreamGuardFilter.systemextension; sourceTree = BUILT_PRODUCTS_DIR; };
+		7ADDAA9FA862DA7286744893 /* IPCClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPCClient.swift; sourceTree = "<group>"; };
+		83904F914739C7EA75A3B7F2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9DF47A2914F8164E7D090597 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A935EC5C2FB61BE33CD941E7 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		C1D2B2B2BC29165A141AF9B1 /* FilterController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterController.swift; sourceTree = "<group>"; };
+		C4069CAAA430B8397FD188D9 /* ListsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsView.swift; sourceTree = "<group>"; };
+		DAE696FD3A7C1B0E3B94BACC /* StreamGuardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamGuardApp.swift; sourceTree = "<group>"; };
+		DB9525A65BE0CF6769D9CED0 /* StreamGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StreamGuard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDE1616EA6C9CDC46CF58DBE /* SharedRuleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedRuleStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07CB229B67B39728F3749CC7 /* StreamGuardFilter */ = {
+			isa = PBXGroup;
+			children = (
+				02273B828A47388AEC52962E /* FilterDataProvider.swift */,
+			);
+			name = StreamGuardFilter;
+			path = SystemExtension/StreamGuardFilter;
+			sourceTree = "<group>";
+		};
+		1188C6C4A709528E3A484D7F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB9525A65BE0CF6769D9CED0 /* StreamGuard.app */,
+				67D4108A9C6DC5A128F17215 /* StreamGuardFilter.systemextension */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29D09B6260960E0C1BBAB8AA /* StreamGuardApp */ = {
+			isa = PBXGroup;
+			children = (
+				07E0875CEAC23772598B21B2 /* AppState.swift */,
+				C1D2B2B2BC29165A141AF9B1 /* FilterController.swift */,
+				7ADDAA9FA862DA7286744893 /* IPCClient.swift */,
+				DAE696FD3A7C1B0E3B94BACC /* StreamGuardApp.swift */,
+				B5DDBA4400A3F8CA81D4D822 /* Models */,
+				489B4B939124067D0C695068 /* Views */,
+			);
+			name = StreamGuardApp;
+			path = Sources/StreamGuardApp;
+			sourceTree = "<group>";
+		};
+		4153FF82024DD6512D8EA200 = {
+			isa = PBXGroup;
+			children = (
+				29D09B6260960E0C1BBAB8AA /* StreamGuardApp */,
+				07CB229B67B39728F3749CC7 /* StreamGuardFilter */,
+				E14DBDAA4B4F9F108759986F /* StreamGuardShared */,
+				1188C6C4A709528E3A484D7F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		489B4B939124067D0C695068 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				37F4908E8A8893BD99195E00 /* CustomRulesView.swift */,
+				A935EC5C2FB61BE33CD941E7 /* DashboardView.swift */,
+				C4069CAAA430B8397FD188D9 /* ListsView.swift */,
+				197077D4B76F872F941AB047 /* LiveFeedView.swift */,
+				83904F914739C7EA75A3B7F2 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B5DDBA4400A3F8CA81D4D822 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9DF47A2914F8164E7D090597 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E14DBDAA4B4F9F108759986F /* StreamGuardShared */ = {
+			isa = PBXGroup;
+			children = (
+				FDE1616EA6C9CDC46CF58DBE /* SharedRuleStore.swift */,
+			);
+			name = StreamGuardShared;
+			path = Sources/StreamGuardShared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B6E71A4E33B677009DD95ECF /* StreamGuardFilter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1B1648215E7BE877510F9F8 /* Build configuration list for PBXNativeTarget "StreamGuardFilter" */;
+			buildPhases = (
+				50547432138067A01596C164 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StreamGuardFilter;
+			packageProductDependencies = (
+			);
+			productName = StreamGuardFilter;
+			productReference = 67D4108A9C6DC5A128F17215 /* StreamGuardFilter.systemextension */;
+			productType = "com.apple.product-type.system-extension";
+		};
+		BE6BC1635AF79FCF7020FA6D /* StreamGuard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7EE7ABC279DD89CFFE11619 /* Build configuration list for PBXNativeTarget "StreamGuard" */;
+			buildPhases = (
+				B2C16420B2A46F2564BF3447 /* Sources */,
+				D757DE1E01542A5725641D80 /* Embed System Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C5784813137DDDCA6FA1AAE7 /* PBXTargetDependency */,
+			);
+			name = StreamGuard;
+			packageProductDependencies = (
+			);
+			productName = StreamGuard;
+			productReference = DB9525A65BE0CF6769D9CED0 /* StreamGuard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		75BD10C94690D3C5BED4FA29 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B6E71A4E33B677009DD95ECF = {
+						ProvisioningStyle = Automatic;
+					};
+					BE6BC1635AF79FCF7020FA6D = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 675C74AB9031509C5E4FA764 /* Build configuration list for PBXProject "StreamGuard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4153FF82024DD6512D8EA200;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1188C6C4A709528E3A484D7F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BE6BC1635AF79FCF7020FA6D /* StreamGuard */,
+				B6E71A4E33B677009DD95ECF /* StreamGuardFilter */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50547432138067A01596C164 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B6798D2D511B26C18D176BC /* FilterDataProvider.swift in Sources */,
+				EB601096BBF8874057E096B9 /* SharedRuleStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2C16420B2A46F2564BF3447 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DFEC30EC8EDF562D7BA43164 /* AppState.swift in Sources */,
+				F335BCA0827B6AE750538892 /* CustomRulesView.swift in Sources */,
+				CB1FED277EC6D4070E874C53 /* DashboardView.swift in Sources */,
+				02DAFB076F170423AC8B3C9B /* FilterController.swift in Sources */,
+				EE7E487A73E4E9863117A3F4 /* IPCClient.swift in Sources */,
+				BE3B9415EA3C40A7173DB0DC /* ListsView.swift in Sources */,
+				27C788DFCE0CBAA3A5142C37 /* LiveFeedView.swift in Sources */,
+				C5B4B767F2A080FDA6415F99 /* Models.swift in Sources */,
+				1FDC2980170C03367EB0D76F /* SettingsView.swift in Sources */,
+				22C0C6B17DC8881CB180A3C7 /* SharedRuleStore.swift in Sources */,
+				B6824A3F2D8A089CB1A51741 /* StreamGuardApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C5784813137DDDCA6FA1AAE7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B6E71A4E33B677009DD95ECF /* StreamGuardFilter */;
+			targetProxy = EF6AB5AA1A8F551F1A4DC7D6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		06F463EB734D52852F3B3B01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SystemExtension/StreamGuardApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "SystemExtension/StreamGuardApp-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.streamguard.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1F1FC24BF2B345A850CE4077 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		23374236365318E465D75C68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SystemExtension/StreamGuardFilter/StreamGuardFilter.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SystemExtension/StreamGuardFilter/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.streamguard.app.FilterExtension;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		2BF9C3D347F788DC9B776BBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		4E39E558E31A34F3E6161081 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SystemExtension/StreamGuardFilter/StreamGuardFilter.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SystemExtension/StreamGuardFilter/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.streamguard.app.FilterExtension;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		87114A987D709D7BAF643ABD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SystemExtension/StreamGuardApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "SystemExtension/StreamGuardApp-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.streamguard.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		675C74AB9031509C5E4FA764 /* Build configuration list for PBXProject "StreamGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BF9C3D347F788DC9B776BBB /* Debug */,
+				1F1FC24BF2B345A850CE4077 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1B1648215E7BE877510F9F8 /* Build configuration list for PBXNativeTarget "StreamGuardFilter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E39E558E31A34F3E6161081 /* Debug */,
+				23374236365318E465D75C68 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E7EE7ABC279DD89CFFE11619 /* Build configuration list for PBXNativeTarget "StreamGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				87114A987D709D7BAF643ABD /* Debug */,
+				06F463EB734D52852F3B3B01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 75BD10C94690D3C5BED4FA29 /* Project object */;
+}
